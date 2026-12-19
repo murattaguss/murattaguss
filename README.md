@@ -1,9 +1,6 @@
 ## Hi, I'm Murat
 
-Final-year Computer Engineering student at Yıldız Technical University, İstanbul. I'm mostly interested in NLP and machine learning, and I also enjoy backend and mobile work.
-
-- Capstone: multi-class sentiment analysis on Turkish text, fine-tuning large and small language models and building the training and evaluation pipeline around them
-- AI Intern at Bluesense
+Final-year Computer Engineering student at Yıldız Technical University. Interested in AI and machine learning.
 
 ### Projects
 
