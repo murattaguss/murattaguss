@@ -1,6 +1,6 @@
 ## Hi, I'm Murat
 
-Final-year Computer Engineering student at Yıldız Technical University. Interested in AI and machine learning.
+Final-year Computer Engineering student at Yıldız Technical University.
 
 ### Projects
 
