@@ -13,8 +13,39 @@ Final-year Computer Engineering student at Yıldız Technical University.
 | [tableflow](https://github.com/murattaguss/tableflow) | Restaurant order and reservation system with the business rules in PostgreSQL | PostgreSQL, FastAPI |
 | [clinic-management-system](https://github.com/murattaguss/clinic-management-system) | Patients, appointments and cashier for a clinic | FastAPI, SQLAlchemy |
 
-### Tools I use
+### Tools
 
-Python, Java, C/C++, SQL, R, Swift · PyTorch, Hugging Face, scikit-learn · FastAPI, PostgreSQL, Docker, Git
+<table>
+  <tr>
+    <td>Languages</td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+      <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C">
+      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL">
+    </td>
+  </tr>
+  <tr>
+    <td>Backend &amp; DB</td>
+    <td>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+    </td>
+  </tr>
+  <tr>
+    <td>Mobile</td>
+    <td>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+    </td>
+  </tr>
+  <tr>
+    <td>Tools</td>
+    <td>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+    </td>
+  </tr>
+</table>
 
 [LinkedIn](https://www.linkedin.com/in/murattagss)
