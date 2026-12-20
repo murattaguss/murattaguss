@@ -6,6 +6,7 @@ Final-year Computer Engineering student at Yıldız Technical University.
 
 | Project | What it is | Stack |
 |---|---|---|
+| [turkish-emotion-classification](https://github.com/murattaguss/turkish-emotion-classification) | Capstone project: 7-class emotion classification of Turkish text, comparing fine-tuned encoders with LoRA-tuned Gemma 3 and Qwen3 (best macro F1 0.82) | PyTorch, Transformers, Unsloth |
 | [self-balancing-care-robot](https://github.com/murattaguss/self-balancing-care-robot) | Two-wheeled self-balancing robot with LQR control, a gesture glove and a Flutter test app | ESP32, C++, Flutter |
 | [colorai](https://github.com/murattaguss/colorai) | iOS app that turns photos into colour-by-number puzzles, image processing runs on the phone | Swift, SwiftUI, FastAPI |
 | [hadoop-tfidf-search-engine](https://github.com/murattaguss/hadoop-tfidf-search-engine) | TF-IDF inverted index built with MapReduce, searched through WebHDFS | Java, Hadoop |
